@@ -25,6 +25,15 @@ export default function AppLayout() {
                 {t("footer.author")}
                 <span aria-hidden="true"> · </span>
                 Thomas Orlans
+                <span aria-hidden="true"> · </span>
+                <a
+                  href="https://easytodev.net/"
+                  target="_blank"
+                  rel="noopener"
+                  className="underline underline-offset-2 transition-colors hover:text-primary"
+                >
+                  EasyToDev
+                </a>
               </p>
             </div>
 

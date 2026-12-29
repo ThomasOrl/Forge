@@ -27,6 +27,7 @@ export const translations = {
     },
     footer: {
       author: "Designer",
+      madeBy: "Créé par",
       socialLinks: "Réseaux sociaux de Thomas",
       githubProfile: "Profil GitHub de Thomas (nouvel onglet)",
       linkedinProfile: "Profil LinkedIn de Thomas (nouvel onglet)",
@@ -416,6 +417,7 @@ export const translations = {
     },
     footer: {
       author: "Designer",
+      madeBy: "Made by",
       socialLinks: "Thomas's social profiles",
       githubProfile: "Thomas's GitHub profile (opens in a new tab)",
       linkedinProfile: "Thomas's LinkedIn profile (opens in a new tab)",
@@ -800,6 +802,7 @@ export const translations = {
     },
     footer: {
       author: "Designer",
+      madeBy: "Creato da",
       socialLinks: "Profili social di Thomas",
       githubProfile: "Profilo GitHub di Thomas (si apre in una nuova scheda)",
       linkedinProfile: "Profilo LinkedIn di Thomas (si apre in una nuova scheda)",
@@ -1192,6 +1195,7 @@ export const translations = {
     },
     footer: {
       author: "Diseñador",
+      madeBy: "Creado por",
       socialLinks: "Perfiles sociales de Thomas",
       githubProfile: "Perfil de GitHub de Thomas (se abre en una pestaña nueva)",
       linkedinProfile: "Perfil de LinkedIn de Thomas (se abre en una pestaña nueva)",
